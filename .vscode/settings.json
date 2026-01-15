@@ -1,0 +1,5 @@
+{
+    "python.terminal.executeInTerminal": true,
+    "code-runner.runInTerminal": true,
+    "python.REPL.sendToNative": false
+}
