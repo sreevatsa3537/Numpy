@@ -38,3 +38,42 @@ print(y.ndim)
 print(y.shape)
 # to access elements in 3-D array use [depth,row,column] outside to inside 
 print(y[0,1,0]) # 4
+# INitializing different types of arrays
+typ1=np.zeros((3,3,3))
+print(typ1) # 3-D array with all elements as 0
+typ2=np.ones((2,4))
+print(typ2) # 2-D array with all elements as 1
+typ3=np.full((2,3,4),7)# shape and then outside value
+print(typ3) # 2-D array with all elements as 7
+typ4=np.full_like(typ2,5) # shape taken from typ2 and all elements as 5
+print(typ4)
+typ5=np.random.rand(4,4,6) # 4x4x6 array with random values between 0 and 1
+print(typ5)
+typ6=np.random.randint(1,100,size=(3,3)) # 3x3 array with random integers between 1 and 100
+print(typ6)
+typ7=np.identity(5) # 5x5 identity matrix
+print(typ7)
+# Repeating and reshaping arrays
+rep1=np.array([1,2,3])  
+r1=np.repeat(rep1,3)# repeats each element 3 times
+print(r1) # output [1 1 1 2 2 2 3 3 3]
+
+## COPYING ARRRAYS 
+q=np.array([5,60,90])
+w=q
+w[0]=100
+print(q) # q also changes because w is just a reference to q and to avoid this we use copy()
+e=q.copy()
+e[1]=200
+print(q) # q remains unchanged
+print("---------------------------")
+print("___________________________")
+### BASIC OPERATIONS ON ARRAYS
+add=np.array([1,2,3])
+sub=np.array([4,5,6])
+print(add+sub) # element wise addition
+print(sub-add) # element wise subtraction
+print(add/2)
+print(sub-4)
+print(np.sin(add)) # element wise sine function
+print(np.cos(sub)) # element wise cosine function
